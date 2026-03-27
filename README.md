@@ -3,13 +3,17 @@
 ## 🚀 Tech Stack
 - Playwright
 - TypeScript
-- Page Object Model
+- Page Object Model (POM)
+
+## 📁 Project Structure
+- pages/ → Page Object classes
+- tests/ → Test files
+- playwright.config.ts → Configurations
 
 ## ✅ Features
 - Login Test (Success)
 - Login Test (Fail)
 - Error Message Validation
-- Clean Project Structure
 
 ## 🧪 Run Tests
 ```bash
